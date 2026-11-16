@@ -1,0 +1,150 @@
+
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Keranjang Belanja - Market SVP</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="/css/style.css">
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <header class="navbar">
+
+        <div class="nav-container">
+
+            <a href="/" class="brand">
+                <div class="brand-icon">M</div>
+                <span>Market<span class="brand-highlight">SVP</span></span>
+            </a>
+
+            <div class="cart-nav-title">
+                Keranjang Belanja
+            </div>
+
+            <a href="/" class="cart-back-link">
+                ← Lanjut Belanja
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <!-- CART PAGE -->
+
+    <main class="cart-page">
+
+        <div class="cart-heading">
+
+            <div>
+                <span class="section-label">BELANJA KAMU</span>
+
+                <h1>Keranjang Belanja</h1>
+
+                <p>
+                    Periksa kembali produk pilihanmu sebelum melanjutkan.
+                </p>
+            </div>
+
+            <span class="cart-total-items" id="cartTotalItems">
+                0 Produk
+            </span>
+
+        </div>
+
+
+        <div class="cart-layout">
+
+            <!-- DAFTAR PRODUK -->
+
+            <section class="cart-products">
+
+                <div class="cart-products-header">
+
+                    <label class="cart-select-all">
+                        <input type="checkbox" id="selectAll" checked>
+                        <span>Pilih Semua</span>
+                    </label>
+
+                    <span>Produk</span>
+
+                </div>
+
+                <div id="cartItems">
+
+                    <div class="cart-loading">
+                        <div class="spinner"></div>
+                        <p>Memuat keranjang...</p>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- RINGKASAN -->
+
+            <aside class="cart-summary">
+
+                <h2>Ringkasan Belanja</h2>
+
+                <div class="summary-row">
+                    <span>Jumlah Produk</span>
+                    <strong id="summaryQuantity">0</strong>
+                </div>
+
+                <div class="summary-row">
+                    <span>Subtotal</span>
+                    <strong id="summarySubtotal">Rp 0</strong>
+                </div>
+
+                <div class="summary-divider"></div>
+
+                <div class="summary-total">
+                    <span>Total</span>
+                    <strong id="summaryTotal">Rp 0</strong>
+                </div>
+
+                <button
+                    type="button"
+                    class="checkout-button"
+                    id="checkoutButton"
+                    disabled
+                >
+                    Lanjut ke Checkout →
+                </button>
+
+                <p class="summary-note">
+                    Ongkos kirim akan dihitung pada tahap checkout.
+                </p>
+
+            </aside>
+
+        </div>
+
+    </main>
+
+
+    <!-- TOAST -->
+
+    <div class="toast" id="toast"></div>
+
+
+    <script src="/js/cart.js"></script>
+
+</body>
+
+</html>

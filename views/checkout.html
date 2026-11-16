@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Checkout - MarketSVP</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="/css/style.css">
+
+</head>
+
+<body>
+
+    <header class="navbar">
+
+        <div class="nav-container">
+
+            <a href="/" class="brand">
+                <div class="brand-icon">M</div>
+                <span>Market<span class="brand-highlight">SVP</span></span>
+            </a>
+
+            <div class="checkout-nav-title">
+                Checkout
+            </div>
+
+            <a href="/cart" class="cart-back-link">
+                ← Kembali ke Keranjang
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <main class="checkout-page">
+
+        <div class="checkout-heading">
+
+            <span class="section-label">SELANGKAH LAGI</span>
+
+            <h1>Checkout</h1>
+
+            <p>
+                Pastikan alamat dan pesanan kamu sudah benar.
+            </p>
+
+        </div>
+
+
+        <div id="checkoutContent">
+
+            <div class="checkout-loading">
+                Memuat data checkout...
+            </div>
+
+        </div>
+
+
+        <div id="checkoutSuccess" class="checkout-success" hidden>
+
+            <div class="success-icon">✓</div>
+
+            <h2>Pesanan Berhasil Dibuat!</h2>
+
+            <p>Terima kasih sudah berbelanja di MarketSVP.</p>
+
+            <div class="success-order-code">
+                <span>Kode Pesanan</span>
+                <strong id="successOrderCode"></strong>
+            </div>
+
+            <p class="success-payment-note">
+                Status pembayaran: Menunggu pembayaran.
+            </p>
+
+            <a href="/" class="checkout-success-button">
+                Kembali Belanja
+            </a>
+
+        </div>
+
+    </main>
+
+
+    <div class="toast" id="checkoutToast"></div>
+
+
+    <script src="/js/checkout.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel Toko - Market SVP</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/dashboard.css">
+</head>
+
+<body>
+    <div class="layout">
+        <aside class="sidebar">
+            <div class="brand">
+                <div class="brand-icon">M</div><span>Market SVP</span>
+            </div>
+            <nav>
+                <button class="nav-btn active" data-view="overview">Ringkasan</button>
+                <button class="nav-btn" data-view="products">Produk</button>
+                <button class="nav-btn" data-view="categories">Kategori</button>
+            </nav>
+            <div class="side-foot">
+                <div id="adminName" class="admin-name"></div>
+                <button id="logoutBtn" class="btn ghost">Keluar</button>
+            </div>
+        </aside>
+
+        <main class="content">
+            <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+            <section id="view-overview" class="view active">
+                <h1>Ringkasan</h1>
+                <div class="stats" id="stats"></div>
+            </section>
+
+            <section id="view-products" class="view">
+                <h1>Produk</h1>
+                <form id="productForm" class="panel grid">
+                    <h2 id="formTitle">Tambah produk</h2>
+                    <input type="hidden" name="id">
+                    <label class="wide">Nama produk<input name="nama_produk" required minlength="2"
+                            maxlength="200"></label>
+                    <label>Harga (Rp)<input name="harga" type="number" min="1" step="any" required></label>
+                    <label>Stok<input name="stok" type="number" min="0" step="1" required></label>
+                    <label>Kategori<select name="category_id" id="categorySelect" required></select></label>
+                    <label>Deskripsi (opsional)<input name="deskripsi" maxlength="1000"></label>
+                    <label class="wide">
+                        Foto produk (JPG, PNG, WEBP)
+                        <input type="file" name="image" id="productImage" accept="image/jpeg,image/png,image/webp">
+                    </label>
+
+                    <div class="wide">
+                        <img id="imagePreview" src="" alt="Preview foto produk"
+                            style="display:none; width:130px; height:130px; object-fit:cover; border-radius:10px; border:1px solid #e5eaf1;">
+                    </div>
+                    <div class="wide row">
+                        <button class="btn primary" type="submit" id="saveBtn">Tambah produk</button>
+                        <button class="btn" type="button" id="cancelBtn" style="display:none">Batal</button>
+                    </div>
+                </form>
+                <div class="panel table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Produk</th>
+                                <th>Harga</th>
+                                <th>Stok</th>
+                                <th>Status</th>
+                                <th></th>
+                            </tr>
+                        </thead>
+                        <tbody id="productRows"></tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section id="view-categories" class="view">
+                <h1>Kategori</h1>
+                <form id="catForm" class="panel row">
+                    <input name="nama_kategori" placeholder="Nama kategori baru" required minlength="2" maxlength="100">
+                    <button class="btn primary" type="submit">Tambah kategori</button>
+                </form>
+                <div class="panel table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Kategori</th>
+                                <th>Jumlah produk</th>
+                            </tr>
+                        </thead>
+                        <tbody id="catRows"></tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="/js/admin.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Market SVP - Belanja Online</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <header class="navbar">
+        <div class="nav-container">
+
+            <a href="/" class="brand">
+                <div class="brand-icon">M</div>
+                <span>Market<span class="brand-highlight">SVP</span></span>
+            </a>
+
+            <div class="search-box">
+                <span class="search-icon">⌕</span>
+                <input type="text" id="searchInput" placeholder="Cari produk yang kamu inginkan...">
+                <button id="searchBtn">Cari</button>
+            </div>
+
+            <div class="nav-actions">
+
+                <button class="cart-button" id="cartButton">
+                    <span>🛒</span>
+                    <span>Keranjang</span>
+                </button>
+
+                <div id="accountArea">
+                    <a href="/auth" class="login-button">Masuk</a>
+                    <a href="/auth" class="register-button">Daftar</a>
+                </div>
+
+            </div>
+
+        </div>
+    </header>
+
+
+    <!-- HERO -->
+
+    <section class="hero">
+        <div class="hero-container">
+
+            <div class="hero-content">
+
+                <span class="hero-label">
+                    SELAMAT DATANG DI MARKET SVP
+                </span>
+
+                <h1>
+                    Temukan Produk
+                    <span>Favoritmu</span>
+                    Di Sini.
+                </h1>
+
+                <p>
+                    Belanja berbagai produk pilihan dengan mudah,
+                    praktis, dan nyaman hanya di Market SVP.
+                </p>
+
+                <button class="hero-button"
+                    onclick="document.getElementById('productsSection').scrollIntoView({behavior:'smooth'})">
+                    Mulai Belanja <span>→</span>
+                </button>
+
+            </div>
+
+            <div class="hero-decoration">
+                <div class="hero-circle circle-one"></div>
+                <div class="hero-circle circle-two"></div>
+
+                <div class="hero-shopping">
+                    <span>🛍️</span>
+                </div>
+
+                <div class="floating-card">
+                    <span>✨</span>
+                    <div>
+                        <strong>Happy Shopping!</strong>
+                        <small>Belanja jadi lebih mudah</small>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- KATEGORI -->
+
+    <section class="category-section">
+
+        <div class="section-heading">
+            <div>
+                <span class="section-label">JELAJAHI</span>
+                <h2>Kategori Produk</h2>
+                <p>Pilih kategori sesuai kebutuhanmu.</p>
+            </div>
+        </div>
+
+        <div class="category-list" id="categoryList">
+
+            <button class="category-card active" data-category="">
+                <span class="category-icon">▦</span>
+                <strong>Semua Produk</strong>
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- PRODUK -->
+
+    <section class="products-section" id="productsSection">
+
+        <div class="section-heading product-heading">
+
+            <div>
+                <span class="section-label">PILIHAN UNTUKMU</span>
+                <h2>Semua Produk</h2>
+                <p>Temukan produk menarik dari Market SVP.</p>
+            </div>
+
+            <span class="product-count" id="productCount">
+                Memuat produk...
+            </span>
+
+        </div>
+
+        <div class="product-grid" id="productGrid">
+
+            <div class="loading">
+                <div class="spinner"></div>
+                <p>Memuat produk...</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <div class="footer-container">
+
+            <div class="footer-brand">
+                <div class="brand">
+                    <div class="brand-icon">M</div>
+                    <span>Market<span class="brand-highlight">SVP</span></span>
+                </div>
+
+                <p>
+                    Temukan berbagai produk pilihan
+                    dan nikmati pengalaman belanja yang praktis.
+                </p>
+            </div>
+
+            <div class="footer-info">
+                <strong>Market SVP</strong>
+                <span>Marketplace untuk kebutuhanmu.</span>
+                <span>© 2026 Market SVP. All rights reserved.</span>
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- NOTIFIKASI -->
+
+    <div class="toast" id="toast"></div>
+
+
+    <script src="/js/main.js"></script>
+
+</body>
+
+</html>

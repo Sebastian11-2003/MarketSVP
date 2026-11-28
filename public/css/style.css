@@ -9,20 +9,20 @@
 }
 
 :root {
-    --primary: #2878f0;
-    --primary-dark: #1764d5;
-    --primary-light: #edf4ff;
+    --primary: #7a4a2e;
+    --primary-dark: #5f3a23;
+    --primary-light: #f4ebe3;
 
-    --text: #17243a;
-    --muted: #8491a5;
+    --text: #2a211b;
+    --muted: #8a7a6e;
 
-    --background: #f7f9fc;
+    --background: #f8f5f2;
     --white: #ffffff;
 
-    --border: #e7ecf3;
+    --border: #ece4dc;
 
     --radius: 14px;
-    --shadow: 0 5px 20px rgba(23, 36, 58, 0.05);
+    --shadow: 0 5px 20px rgba(60, 38, 22, 0.06);
 }
 
 body {
@@ -115,7 +115,7 @@ a {
     display: flex;
     align-items: center;
 
-    background: #f5f7fa;
+    background: #f8f5f2;
     border: 1px solid var(--border);
     border-radius: 10px;
 
@@ -219,9 +219,9 @@ a {
 .hero {
     background: linear-gradient(
         115deg,
-        #eaf3ff,
-        #f5f9ff 55%,
-        #e3efff
+        #f4ebe3,
+        #faf6f2 55%,
+        #efe2d6
     );
 
     overflow: hidden;
@@ -271,7 +271,7 @@ a {
     margin-top: 17px;
 
     font-size: 13px;
-    color: #68778c;
+    color: #75665b;
 }
 
 .hero-button {
@@ -319,13 +319,13 @@ a {
 .circle-one {
     width: 240px;
     height: 240px;
-    background: rgba(40, 120, 240, 0.09);
+    background: rgba(122, 74, 46, 0.09);
 }
 
 .circle-two {
     width: 175px;
     height: 175px;
-    background: rgba(40, 120, 240, 0.12);
+    background: rgba(122, 74, 46, 0.12);
 }
 
 .hero-shopping {
@@ -341,7 +341,7 @@ a {
     background: white;
     border-radius: 35px;
 
-    box-shadow: 0 15px 45px rgba(40, 120, 240, 0.14);
+    box-shadow: 0 15px 45px rgba(122, 74, 46, 0.16);
 
     transform: rotate(-8deg);
 }
@@ -463,7 +463,7 @@ a {
     display: grid;
     place-items: center;
 
-    background: #edf3fc;
+    background: #f4ebe3;
     border-radius: 12px;
 
     font-size: 22px;
@@ -514,7 +514,7 @@ a {
 
 .product-card:hover {
     transform: translateY(-5px);
-    box-shadow: 0 12px 30px rgba(23, 36, 58, 0.08);
+    box-shadow: 0 12px 30px rgba(60, 38, 22, 0.10);
 }
 
 .product-image {
@@ -525,11 +525,11 @@ a {
 
     background: linear-gradient(
         145deg,
-        #f0f5fc,
-        #e8f0fc
+        #f6efe8,
+        #efe5dc
     );
 
-    color: #a2b7d5;
+    color: #c9b8a8;
     font-size: 50px;
 }
 
@@ -594,7 +594,7 @@ a {
 .product-store {
     margin-top: 9px;
 
-    color: #64748b;
+    color: #75665b;
     font-size: 10px;
 }
 
@@ -644,7 +644,7 @@ a {
     width: 30px;
     height: 30px;
 
-    border: 3px solid #e3eaf4;
+    border: 3px solid #ece4dc;
     border-top-color: var(--primary);
 
     border-radius: 50%;
@@ -664,7 +664,7 @@ a {
 ===================================== */
 
 .footer {
-    background: #17243a;
+    background: #2a211b;
     color: white;
 }
 
@@ -686,7 +686,7 @@ a {
 .footer-brand p {
     margin-top: 14px;
 
-    color: #aab7ca;
+    color: #cbbfb4;
     font-size: 11px;
 }
 
@@ -699,7 +699,7 @@ a {
     flex-direction: column;
     gap: 7px;
 
-    color: #aab7ca;
+    color: #cbbfb4;
     font-size: 10px;
 }
 
@@ -720,7 +720,7 @@ a {
 
     padding: 13px 18px;
 
-    background: #17243a;
+    background: #2a211b;
     color: white;
 
     border-radius: 9px;
@@ -838,7 +838,7 @@ a {
     position: fixed;
     inset: 0;
     z-index: 9999;
-    background: rgba(15, 30, 50, 0.55);
+    background: rgba(42, 28, 20, 0.55);
     display: none;
     align-items: center;
     justify-content: center;
@@ -882,7 +882,7 @@ a {
     height: 36px;
     border: none;
     border-radius: 50%;
-    background: #f1f4f8;
+    background: #f1eae3;
     color: #333;
     font-size: 25px;
     cursor: pointer;
@@ -890,7 +890,7 @@ a {
 }
 
 .product-modal-close:hover {
-    background: #e4eaf2;
+    background: #e8ddd2;
 }
 
 .product-detail {
@@ -902,7 +902,7 @@ a {
 
 .product-detail-image {
     min-height: 330px;
-    background: #f1f6fc;
+    background: #f6efe8;
     border-radius: 14px;
     display: flex;
     align-items: center;
@@ -919,14 +919,14 @@ a {
 
 .product-detail-info h2 {
     font-size: 25px;
-    color: #17243a;
+    color: #2a211b;
     margin: 12px 0;
 }
 
 .product-detail-price {
     font-size: 27px;
     font-weight: 700;
-    color: #2878f0;
+    color: #7a4a2e;
     margin: 18px 0;
 }
 
@@ -942,18 +942,18 @@ a {
 
 .product-detail-divider {
     height: 1px;
-    background: #e5eaf1;
+    background: #ece4dc;
     margin: 22px 0;
 }
 
 .product-detail-info h3 {
     font-size: 16px;
-    color: #17243a;
+    color: #2a211b;
     margin-bottom: 10px;
 }
 
 .product-detail-description {
-    color: #68758a;
+    color: #75665b;
     font-size: 14px;
     line-height: 1.8;
     white-space: pre-line;
@@ -964,7 +964,7 @@ a {
     display: flex;
     align-items: center;
     gap: 12px;
-    background: #f5f8fd;
+    background: #f8f5f2;
     padding: 14px;
     border-radius: 10px;
     margin-top: 22px;
@@ -981,12 +981,12 @@ a {
 }
 
 .product-detail-store small {
-    color: #8491a5;
+    color: #8a7a6e;
     font-size: 12px;
 }
 
 .product-detail-store strong {
-    color: #17243a;
+    color: #2a211b;
     font-size: 14px;
 }
 
@@ -1027,7 +1027,7 @@ a {
     padding: 15px 20px;
     border: none;
     border-radius: 10px;
-    background: #2878f0;
+    background: #7a4a2e;
     color: #fff;
     font-size: 15px;
     font-weight: 700;
@@ -1036,12 +1036,12 @@ a {
 }
 
 .add-cart-button:hover {
-    background: #1764d5;
+    background: #5f3a23;
     transform: translateY(-2px);
 }
 
 .add-cart-button:disabled {
-    background: #9aabc1;
+    background: #b5a79b;
     cursor: not-allowed;
     transform: none;
 }
@@ -1154,7 +1154,7 @@ a {
 .cart-item-image {
     width: 105px;
     height: 105px;
-    background: #f2f6fc;
+    background: #f6efe8;
     border-radius: 11px;
     display: grid;
     place-items: center;
@@ -1227,7 +1227,7 @@ a {
     width: 30px;
     height: 30px;
     border: none;
-    background: #f6f8fb;
+    background: #f8f5f2;
     color: var(--text);
     font-size: 17px;
 }
@@ -1334,7 +1334,7 @@ a {
 }
 
 .checkout-button:disabled {
-    background: #b8c4d5;
+    background: #c9b8a8;
     cursor: not-allowed;
 }
 
@@ -1577,7 +1577,7 @@ a {
 
 .address-option:has(input:checked) {
     border-color: var(--primary);
-    background: #f7faff;
+    background: #faf5f0;
 }
 
 .address-option input {
@@ -1624,7 +1624,7 @@ a {
 
 .no-address {
     padding: 20px;
-    background: #f7f9fc;
+    background: #faf6f2;
     border-radius: 9px;
     text-align: center;
 }
@@ -1645,7 +1645,7 @@ a {
 .address-form {
     padding: 20px;
     margin-top: 18px;
-    background: #f8faff;
+    background: #faf6f2;
     border: 1px solid var(--border);
     border-radius: 10px;
 }
@@ -1714,7 +1714,7 @@ a {
 }
 
 #cancelAddress {
-    background: #e9edf3;
+    background: #ece4dc;
     color: var(--text);
 }
 
@@ -1750,7 +1750,7 @@ a {
     display: grid;
     place-items: center;
     overflow: hidden;
-    background: #f3f6fa;
+    background: #f6efe8;
     border-radius: 9px;
 }
 
@@ -1811,7 +1811,7 @@ a {
 
 .payment-option:has(input:checked) {
     border-color: var(--primary);
-    background: #f7faff;
+    background: #faf5f0;
 }
 
 .payment-option input {
@@ -1903,7 +1903,7 @@ a {
 }
 
 .place-order-button:disabled {
-    background: #b8c4d5;
+    background: #c9b8a8;
     cursor: not-allowed;
 }
 
@@ -1975,7 +1975,7 @@ a {
     padding: 18px;
     margin: 23px 0;
     border-radius: 9px;
-    background: #f5f8fc;
+    background: #faf6f2;
     display: flex;
     flex-direction: column;
     gap: 8px;
@@ -2079,13 +2079,13 @@ a {
     overflow: hidden;
     border-radius: 14px;
     background: #ffffff;
-    border: 1px solid #e7ecf3;
+    border: 1px solid #ece4dc;
     transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
 
 .product-card:hover {
     transform: translateY(-5px);
-    box-shadow: 0 12px 30px rgba(23, 36, 58, 0.10);
+    box-shadow: 0 12px 30px rgba(60, 38, 22, 0.12);
 }
 
 /* AREA FOTO PRODUK */
@@ -2123,7 +2123,7 @@ a {
 /* FOTO KOSONG */
 .product-image span {
     font-size: 50px;
-    color: #a2b7d5;
+    color: #c9b8a8;
 }
 
 /* INFORMASI PRODUK */
@@ -2146,7 +2146,7 @@ a {
     justify-content: center;
 
     overflow: hidden;
-    background: #f8fafc;
+    background: #faf6f2;
     border-radius: 14px;
 }
 
